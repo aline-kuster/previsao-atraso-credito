@@ -1,0 +1,9 @@
+variavel,peso_logistica,importancia_arvore
+atraso_ultimo_mes,0.4407,0.6606
+maior_atraso_6m,0.206,0.1623
+meses_com_atraso,0.2704,0.0555
+uso_medio_do_limite,0.0968,0.0374
+limite,-0.1863,0.0343
+uso_do_limite,-0.0524,0.0243
+pago_sobre_limite,-0.072,0.021
+meses_sem_pagar,0.1836,0.0045

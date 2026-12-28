@@ -1,0 +1,47 @@
+{
+  "clientes": 29965,
+  "taxa_de_atraso": 0.2213,
+  "treino": 17979,
+  "validacao": 5993,
+  "teste": 5993,
+  "melhor_na_validacao": "Árvore de decisão",
+  "parametros": {
+    "Regressão logística": {
+      "melhor": {
+        "logisticregression__alpha": 100
+      },
+      "auc_cv": 0.7663,
+      "auc_treino": 0.7669
+    },
+    "Árvore de decisão": {
+      "melhor": {
+        "max_depth": 8,
+        "min_samples_leaf": 200
+      },
+      "auc_cv": 0.7744,
+      "auc_treino": 0.7939
+    }
+  },
+  "ic95_auc": {
+    "Regra simples": [
+      0.6814,
+      0.7108
+    ],
+    "Regressão logística": [
+      0.7512,
+      0.7801
+    ],
+    "Árvore de decisão": [
+      0.7636,
+      0.7933
+    ],
+    "árvore menos logística": [
+      0.0046,
+      0.021
+    ],
+    "árvore menos regra": [
+      0.072,
+      0.0938
+    ]
+  }
+}

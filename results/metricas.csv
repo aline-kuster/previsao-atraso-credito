@@ -1,0 +1,4 @@
+modelo,auc_validacao,auc,gini,ks,corte,precisao,recall,marcados_como_risco
+Regra simples,0.6992,0.696,0.3919,0.3655,1.0,0.4964,0.5136,0.2289
+Regressão logística,0.7558,0.7667,0.5334,0.4139,0.2403,0.4837,0.583,0.2666
+Árvore de decisão,0.7608,0.7793,0.5585,0.4282,0.2713,0.4742,0.6101,0.2847
